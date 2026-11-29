@@ -1,7 +1,7 @@
 {
   "yuni": {
     "live": true,
-    "viewers": 6494,
+    "viewers": 7120,
     "openDate": "2026-11-29 06:07:07"
   },
   "huya": {
@@ -40,24 +40,24 @@
     "openDate": null
   },
   "nana": {
-    "live": false,
-    "viewers": 0,
-    "openDate": null
+    "live": true,
+    "viewers": 1640,
+    "openDate": "2026-11-29 16:24:23"
   },
   "riko": {
-    "live": false,
-    "viewers": 0,
-    "openDate": null
+    "live": true,
+    "viewers": 3562,
+    "openDate": "2026-11-29 16:01:09"
   },
   "toa": {
-    "live": false,
-    "viewers": 0,
-    "openDate": null
+    "live": true,
+    "viewers": 3929,
+    "openDate": "2026-11-29 16:07:05"
   },
   "rang": {
-    "live": false,
-    "viewers": 0,
-    "openDate": null
+    "live": true,
+    "viewers": 1748,
+    "openDate": "2026-11-29 16:22:29"
   },
   "hiyori": {
     "live": false,
