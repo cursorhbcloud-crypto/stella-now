@@ -10,9 +10,9 @@
     "openDate": null
   },
   "hina": {
-    "live": true,
-    "viewers": 3235,
-    "openDate": "2026-12-08 18:05:31"
+    "live": false,
+    "viewers": 0,
+    "openDate": null
   },
   "mashiro": {
     "live": false,
@@ -20,9 +20,9 @@
     "openDate": null
   },
   "lize": {
-    "live": true,
-    "viewers": 4238,
-    "openDate": "2026-12-08 21:13:58"
+    "live": false,
+    "viewers": 0,
+    "openDate": null
   },
   "tabi": {
     "live": false,
@@ -30,9 +30,9 @@
     "openDate": null
   },
   "shibuki": {
-    "live": true,
-    "viewers": 5516,
-    "openDate": "2026-12-08 18:00:59"
+    "live": false,
+    "viewers": 0,
+    "openDate": null
   },
   "rin": {
     "live": false,
