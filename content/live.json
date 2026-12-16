@@ -10,9 +10,9 @@
     "openDate": null
   },
   "hina": {
-    "live": true,
-    "viewers": 3204,
-    "openDate": "2026-12-15 19:28:15"
+    "live": false,
+    "viewers": 0,
+    "openDate": null
   },
   "mashiro": {
     "live": false,
@@ -35,19 +35,19 @@
     "openDate": null
   },
   "rin": {
-    "live": true,
-    "viewers": 5210,
-    "openDate": "2026-12-15 18:53:22"
+    "live": false,
+    "viewers": 0,
+    "openDate": null
   },
   "nana": {
-    "live": true,
-    "viewers": 7421,
-    "openDate": "2026-12-15 16:00:52"
+    "live": false,
+    "viewers": 0,
+    "openDate": null
   },
   "riko": {
-    "live": true,
-    "viewers": 4424,
-    "openDate": "2026-12-15 15:00:01"
+    "live": false,
+    "viewers": 0,
+    "openDate": null
   },
   "toa": {
     "live": false,
@@ -65,8 +65,8 @@
     "openDate": null
   },
   "mary": {
-    "live": true,
-    "viewers": 6191,
-    "openDate": "2026-12-15 17:03:07"
+    "live": false,
+    "viewers": 0,
+    "openDate": null
   }
 }
