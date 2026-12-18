@@ -45,9 +45,9 @@
     "openDate": null
   },
   "riko": {
-    "live": true,
-    "viewers": 7531,
-    "openDate": "2026-12-18 16:03:45"
+    "live": false,
+    "viewers": 0,
+    "openDate": null
   },
   "toa": {
     "live": false,
@@ -56,7 +56,7 @@
   },
   "rang": {
     "live": true,
-    "viewers": 7949,
+    "viewers": 6027,
     "openDate": "2026-12-18 16:30:35"
   },
   "hiyori": {
