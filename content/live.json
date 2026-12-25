@@ -1,8 +1,8 @@
 {
   "yuni": {
-    "live": false,
-    "viewers": 0,
-    "openDate": null
+    "live": true,
+    "viewers": 1275,
+    "openDate": "2026-12-25 16:58:17"
   },
   "huya": {
     "live": false,
@@ -15,9 +15,9 @@
     "openDate": null
   },
   "mashiro": {
-    "live": false,
-    "viewers": 0,
-    "openDate": null
+    "live": true,
+    "viewers": 1621,
+    "openDate": "2026-12-25 16:50:29"
   },
   "lize": {
     "live": false,
@@ -25,13 +25,13 @@
     "openDate": null
   },
   "tabi": {
-    "live": false,
-    "viewers": 0,
-    "openDate": null
+    "live": true,
+    "viewers": 7521,
+    "openDate": "2026-12-25 14:37:09"
   },
   "shibuki": {
     "live": true,
-    "viewers": 10889,
+    "viewers": 15237,
     "openDate": "2026-12-24 18:00:55"
   },
   "rin": {
@@ -50,9 +50,9 @@
     "openDate": null
   },
   "toa": {
-    "live": false,
-    "viewers": 0,
-    "openDate": null
+    "live": true,
+    "viewers": 4482,
+    "openDate": "2026-12-25 16:25:20"
   },
   "rang": {
     "live": false,
@@ -65,8 +65,8 @@
     "openDate": null
   },
   "mary": {
-    "live": false,
-    "viewers": 0,
-    "openDate": null
+    "live": true,
+    "viewers": 1712,
+    "openDate": "2026-12-25 16:59:00"
   }
 }
