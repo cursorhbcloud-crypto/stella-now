@@ -1,8 +1,8 @@
 {
   "yuni": {
-    "live": true,
-    "viewers": 2544,
-    "openDate": "2026-12-27 22:45:07"
+    "live": false,
+    "viewers": 0,
+    "openDate": null
   },
   "huya": {
     "live": false,
@@ -50,23 +50,23 @@
     "openDate": null
   },
   "toa": {
-    "live": true,
-    "viewers": 2833,
-    "openDate": "2026-12-27 18:28:57"
+    "live": false,
+    "viewers": 0,
+    "openDate": null
   },
   "rang": {
-    "live": true,
-    "viewers": 2531,
-    "openDate": "2026-12-27 18:20:52"
+    "live": false,
+    "viewers": 0,
+    "openDate": null
   },
   "hiyori": {
-    "live": true,
-    "viewers": 10055,
-    "openDate": "2026-12-27 19:30:37"
+    "live": false,
+    "viewers": 0,
+    "openDate": null
   },
   "mary": {
-    "live": true,
-    "viewers": 4929,
-    "openDate": "2026-12-27 18:31:52"
+    "live": false,
+    "viewers": 0,
+    "openDate": null
   }
 }
