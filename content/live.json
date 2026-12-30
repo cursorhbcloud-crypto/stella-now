@@ -1,8 +1,8 @@
 {
   "yuni": {
-    "live": true,
-    "viewers": 9690,
-    "openDate": "2026-12-30 00:51:14"
+    "live": false,
+    "viewers": 0,
+    "openDate": null
   },
   "huya": {
     "live": false,
@@ -25,9 +25,9 @@
     "openDate": null
   },
   "tabi": {
-    "live": false,
-    "viewers": 0,
-    "openDate": null
+    "live": true,
+    "viewers": 10717,
+    "openDate": "2026-12-30 13:33:15"
   },
   "shibuki": {
     "live": false,
