@@ -20,19 +20,19 @@
     "openDate": null
   },
   "lize": {
-    "live": false,
-    "viewers": 0,
-    "openDate": null
+    "live": true,
+    "viewers": 3901,
+    "openDate": "2026-12-30 19:31:44"
   },
   "tabi": {
-    "live": true,
-    "viewers": 10717,
-    "openDate": "2026-12-30 13:33:15"
-  },
-  "shibuki": {
     "live": false,
     "viewers": 0,
     "openDate": null
+  },
+  "shibuki": {
+    "live": true,
+    "viewers": 7101,
+    "openDate": "2026-12-30 19:20:07"
   },
   "rin": {
     "live": false,
@@ -50,9 +50,9 @@
     "openDate": null
   },
   "toa": {
-    "live": false,
-    "viewers": 0,
-    "openDate": null
+    "live": true,
+    "viewers": 2848,
+    "openDate": "2026-12-30 18:59:11"
   },
   "rang": {
     "live": false,
@@ -60,9 +60,9 @@
     "openDate": null
   },
   "hiyori": {
-    "live": false,
-    "viewers": 0,
-    "openDate": null
+    "live": true,
+    "viewers": 10134,
+    "openDate": "2026-12-30 21:00:17"
   },
   "mary": {
     "live": false,
