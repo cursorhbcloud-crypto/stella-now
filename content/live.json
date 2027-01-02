@@ -10,14 +10,14 @@
     "openDate": null
   },
   "hina": {
-    "live": false,
-    "viewers": 0,
-    "openDate": null
+    "live": true,
+    "viewers": 5557,
+    "openDate": "2027-01-02 15:07:47"
   },
   "mashiro": {
-    "live": false,
-    "viewers": 0,
-    "openDate": null
+    "live": true,
+    "viewers": 3605,
+    "openDate": "2027-01-02 16:16:17"
   },
   "lize": {
     "live": false,
@@ -45,14 +45,14 @@
     "openDate": null
   },
   "riko": {
-    "live": false,
-    "viewers": 0,
-    "openDate": null
+    "live": true,
+    "viewers": 4437,
+    "openDate": "2027-01-02 16:48:59"
   },
   "toa": {
-    "live": false,
-    "viewers": 0,
-    "openDate": null
+    "live": true,
+    "viewers": 5229,
+    "openDate": "2027-01-02 15:25:43"
   },
   "rang": {
     "live": false,
